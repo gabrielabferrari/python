@@ -1,0 +1,7 @@
+gabi = 10
+joao vitor = 8
+gabi = 10
+gabi = 10
+bia = 7
+gabi = 10
+karina = 7
